@@ -32,15 +32,11 @@ Vue-build takes those frustrations and hopefully eliminates them with a set of p
 npm install -g vue-build
 ```
 
-## Initiation
+## Scripts
 ```javascript
 // Initiate files/folders
 vue-build init
-```
-See structure for more details
 
-## Scripts
-```javascript
 // Run dev server
 vue-build dev
 
