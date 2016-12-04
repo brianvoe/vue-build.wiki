@@ -55,8 +55,10 @@ vue-build lint
 // Help
 vue-build help
 ```
+### See wiki for more details scripts
 
 ## Roadmap
+  - Optional webpack config
   - Chunk Extracting
   - Express server endpoint additions
   - More expressive console output
