@@ -4,4 +4,4 @@
 
 Welcome to the wiki!
 
-### [Initiation](/wiki/0. Initiation)
+### [Initiation](/brianvoe/vue-build/wiki/0. Initiation)
