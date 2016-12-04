@@ -3,6 +3,7 @@
 Welcome to the wiki!
 
 ### [Initiation](/brianvoe/vue-build/wiki/0.-Initiation)
+This will run an initiation script to create files and folders for application
 
 ### [Development](/brianvoe/vue-build/wiki/1.-Development)
 
